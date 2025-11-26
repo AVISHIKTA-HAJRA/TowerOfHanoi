@@ -1,2 +1,4 @@
 # Ignoring all executable files
 *.exe
+
+TowerOfHanoi_Bitwise.c
